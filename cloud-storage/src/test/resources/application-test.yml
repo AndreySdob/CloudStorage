@@ -1,0 +1,11 @@
+spring:
+  main:
+    allow-bean-definition-overriding: true
+  security:
+    filter:
+      order: 0
+
+app:
+  jwt:
+    secret: testSecretKey1234567890abcdefghijklmnopqrstuvwxyz
+    expiration: 3600000
